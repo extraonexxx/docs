@@ -23,6 +23,13 @@ description: Find RPC URLs, chain IDs, and core network parameters for Unichain 
 | **Block Explorer**     | https://sepolia.uniscan.xyz/                          |
 | **Sequencer Location** | us-east-2 (Ohio)                                      |
 
+Both networks use ETH, so the currency symbol alone cannot tell you which network your app is using.
+When you switch RPC endpoints, call `eth_chainId` with an empty parameter list.
+Check the hexadecimal result against the tables above. Expect `0x82` (130) for Unichain Mainnet or `0x515` (1301) for Unichain Sepolia.
+
+To compare alternatives to the public URLs, check **Blockchain network** and **Limitations** in the [Chain.Love](https://unichain.chain.love/toolbox/apis) Unichain API directory.
+If a provider lists a testnet, confirm that the endpoint supports Unichain Sepolia.
+
 For additional technical context, review:
 
 - [Contract Addresses](/docs/unichain/technical-information/contract-addresses)
